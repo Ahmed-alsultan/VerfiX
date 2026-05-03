@@ -77,32 +77,51 @@ Produces standardized, reusable outputs:
   ]
 }
 
-System Flow
-User submits identity or business data
-Data enters validation pipeline
-Documents are verified and structured
-Trust score is generated
-Output is made reusable via API
-Design Principles
-Trust should be reusable across platforms
-Verification should be structured, not repeated
-System should be API-first
-Modular architecture for scalability
-Planned Modules
-KYC workflow engine
-KYB workflow engine
-Document verification logic
-Trust scoring model
-API integration layer
-Open Questions
-Who performs final verification (central vs partners)?
-Where does liability sit?
-Integration with existing KYC providers
-Status
+## System Flow
 
-Early-stage system design and validation
+1. User submits identity or business data  
+2. Data enters validation pipeline  
+3. Documents are verified and structured  
+4. Trust score is generated  
+5. Output is made reusable via API  
 
-Looking for
-Technical collaborators
-Compliance / KYC experts
-Early validation partners
+---
+
+## Design Principles
+
+- Trust should be reusable across platforms  
+- Verification should be structured, not repeated  
+- System should be API-first  
+- Modular architecture for scalability  
+
+---
+
+## Planned Modules
+
+- KYC workflow engine  
+- KYB workflow engine  
+- Document verification logic  
+- Trust scoring model  
+- API integration layer  
+
+---
+
+## Open Questions
+
+- Who performs final verification (central vs partners)?  
+- Where does liability sit?  
+- Integration with existing KYC providers  
+
+---
+
+## Status
+
+Early-stage system design and validation  
+
+---
+
+## Looking for
+
+- Technical collaborators  
+- Compliance / KYC experts  
+- Early validation partners  
